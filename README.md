@@ -1,7 +1,7 @@
 # Pump Data Analysis 
 
 ## About the Project
-This project is part of my **Data Analysis Internship**. It focuses on exploring and analyzing pump log data using Python and Pandas.
+This project is part of my ** Internship **. It focuses on exploring and analyzing pump log data using Python and Pandas.
 
 The goal is to understand the dataset, identify data quality issues, and compare the average power readings across different pumps.
 
